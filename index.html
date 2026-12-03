@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExploreWorld | Travel & Tourism</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Explore<span>World</span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#destinations">Destinations</a>
+      <a href="#packages">Packages</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+        <h1>Discover the beauty<br>of the world.</h1>
+        <p>Find amazing places, plan unforgettable trips and make memories that last forever.</p>
+        <a class="button" href="#destinations">Explore destinations</a>
+      </div>
+    </section>
+
+    <section class="section" id="destinations">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORE PLACES</p>
+        <h2>Popular destinations</h2>
+        <p>Choose a place for your next adventure.</p>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=900&q=80" alt="Mountain landscape">
+          <div class="card-info"><h3>Manali, India</h3><p>Mountains, snow and peaceful valleys.</p><span>From ₹8,999</span></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=900&q=80" alt="Beach and tropical sea">
+          <div class="card-info"><h3>Goa, India</h3><p>Sunny beaches and lively culture.</p><span>From ₹6,499</span></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80" alt="Taj Mahal">
+          <div class="card-info"><h3>Agra, India</h3><p>History, architecture and heritage.</p><span>From ₹4,999</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-band" id="about">
+      <div><p class="eyebrow">WHY EXPLORE WITH US?</p><h2>Travel more. Worry less.</h2>
+      <p>ExploreWorld is a student web development project that presents destinations, sample tour packages and a simple enquiry form in one place.</p></div>
+      <div class="feature-list"><p>✓ Carefully selected destinations</p><p>✓ Sample budget-friendly packages</p><p>✓ Easy trip enquiry form</p></div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="section-heading"><p class="eyebrow">PLAN YOUR TRIP</p><h2>Featured packages</h2></div>
+      <div class="package-grid">
+        <article class="package-card"><h3>Weekend Escape</h3><p>2 nights · Manali</p><strong>₹8,999</strong><p>Accommodation and sightseeing.</p></article>
+        <article class="package-card popular"><span class="tag">POPULAR</span><h3>Beach Holiday</h3><p>3 nights · Goa</p><strong>₹6,499</strong><p>Stay, local transfers and beach tour.</p></article>
+        <article class="package-card"><h3>Heritage Trail</h3><p>2 nights · Agra</p><strong>₹4,999</strong><p>Guided heritage sightseeing.</p></article>
+      </div>
+      <p class="note">*Prices are sample educational project values and are not live travel offers.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy"><p class="eyebrow">LET'S PLAN SOMETHING</p><h2>Have a destination in mind?</h2><p>Send us your trip details and our demo form will confirm that your enquiry has been received.</p></div>
+      <form id="enquiry-form">
+        <label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="destination">Preferred destination</label>
+        <select id="destination" name="destination" required>
+          <option value="">Select a destination</option><option>Manali</option><option>Goa</option><option>Agra</option><option>Other</option>
+        </select>
+        <label for="message">Message</label><textarea id="message" name="message" rows="3" placeholder="Tell us about your trip"></textarea>
+        <button class="button" type="submit">Send enquiry</button>
+        <p id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#">Explore<span>World</span></a><p>© 2026 ExploreWorld · Student Travel & Tourism Website Project</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
